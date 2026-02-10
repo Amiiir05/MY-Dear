@@ -1,0 +1,60 @@
+body {
+    background: #04126c ;
+}
+
+
+
+.text1 {
+    color: rgb(255, 255, 255);
+    margin: auto 0;
+    font-family: monospace;
+    font-size: 50px;
+    text-align: center;
+}
+
+.block1 {
+    box-shadow: 0px, 0px, 5px, black;
+    width: 900px;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 9%;
+    margin-left: 50vh;
+    text-align: center;
+}
+
+.btn1 {
+    width: 50vh;
+    height: 10vh;
+    border-radius: 9vh;
+}
+
+.text2 {
+    font-size: 10vh;
+    color: rgb(0, 8, 59);
+}
+
+.a1 {
+    text-decoration: none;
+}
+
+
+
+.img1 {
+    position: absolute;
+    width: 10vh;
+    height: 10vh;
+}
+
+.img2 {
+    position: absolute;
+    width: 10vh;
+    height: 10vh;
+
+}
+
+.btn2 {
+    width: 50vh;
+    height: 10vh;
+    border-radius: 9vh;
+}
+

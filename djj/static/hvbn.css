@@ -1,0 +1,19 @@
+body {
+    background: rgb(63, 150, 197);
+}
+
+.a1 {
+    text-decoration: none;
+    margin-right: 5vh; 
+    font-size: 10vh;   
+}
+
+.block1 {
+    width: 900px;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 9%;
+    margin-left: 50vh;
+    text-align: center;
+    margin-top: 15vh;
+}

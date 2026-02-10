@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <h1 class="text1">Главная страница</h1>
+    <br>
+    <div class="block1">
+        <h2 class="text2">Контакты</h2>
+        <div class="box1">
+            <a href="{{ url_for('contact')}}" class="a1"><button class="btn1">WhatsApp</button></a>
+            <img src="{{ url_for('static', filename='img1.jpg')}}" class="img1" alt="">
+        </div>
+        <br><br>
+        <div class="box2">
+            <a href="{{ url_for('contact2')}}" class="a2"><button class="btn2">Telegram</button></a> 
+            <img src="{{ url_for('static', filename='img2.jpg')}}" class="img2" alt="">
+        </div>
+    </div>
+
+</body>
+</html>
